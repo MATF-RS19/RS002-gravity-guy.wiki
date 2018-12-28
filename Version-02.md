@@ -1,7 +1,7 @@
 Version 02
 
 **Done**:
-* Added enemy
+* Added enemy with its movement
 
 **Future plans**:
 * Adding score
