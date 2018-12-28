@@ -5,8 +5,6 @@ Version 01
 * Player changes gravity by pressing 'space' key
 
 **Future plans**:
-* Changing player image
-* Sound
-* Score
+* Adding enemy
 
 ![](https://github.com/MATF-RS19/RS002-gravity-guy/blob/master/Screenshot1.png)
