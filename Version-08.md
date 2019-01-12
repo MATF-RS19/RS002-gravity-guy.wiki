@@ -5,6 +5,10 @@
 * Changed game over game image
 * Added pause game image
 
-**Future plans: **
+**Future plans:**
 * To make levels
 * Maybe add tokens
+
+![Screenshot8a](https://github.com/MATF-RS19/RS002-gravity-guy/blob/master/Screenshot8a.png)
+
+![Screenshot8b](https://github.com/MATF-RS19/RS002-gravity-guy/blob/master/Screenshot8b.png)
